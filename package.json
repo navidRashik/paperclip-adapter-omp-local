@@ -1,7 +1,7 @@
 {
   "name": "paperclip-adapter-omp-local",
   "version": "0.2.0",
-  "description": "Paperclip external adapter that runs OMP (Oh My Pi) as a native local agent runtime \u2014 no shell shim.",
+  "description": "Paperclip external adapter that runs OMP (Oh My Pi) as a native local agent runtime — no shell shim.",
   "keywords": [
     "paperclip",
     "paperclipai",
@@ -64,7 +64,7 @@
   },
   "devDependencies": {
     "@paperclipai/adapter-utils": "2026.831.0-canary.13",
-    "@types/node": "^26.6.11",
+    "@types/node": "^24.19.4",
     "typescript": "^7.0.2"
   },
   "dependencies": {
