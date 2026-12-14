@@ -64,8 +64,8 @@
   },
   "devDependencies": {
     "@paperclipai/adapter-utils": "2026.831.0-canary.13",
-    "@types/node": "^24.0.0",
-    "typescript": "^5.7.0"
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2"
   },
   "dependencies": {
     "picocolors": "^1.1.1"
